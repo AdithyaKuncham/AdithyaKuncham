@@ -58,7 +58,7 @@ adithya.motto = () => "Build. Break. Learn. Repeat.";
 ### <img src="https://api.iconify.design/fluent-color/document-lock-48.svg" height="34" align="top" /> ChronoSeal
 `blockchain` `smart-contracts`
 
-Time-locked question paper distribution: papers stay sealed until the scheduled exam time.
+Research prototype for time-controlled exam paper release. The paper is encrypted and its key is split between exam centers and threshold custodians, so it can only be decrypted once the blockchain clock reaches the release time.
 
 <img src="https://skillicons.dev/icons?i=solidity,js,nodejs&theme=dark" height="30" />
 
@@ -68,11 +68,11 @@ Time-locked question paper distribution: papers stay sealed until the scheduled 
 <td width="50%" valign="top">
 
 ### <img src="https://api.iconify.design/fluent-color/book-open-lightbulb-32.svg" height="34" align="top" /> CourseCraft-AI
-`generative-ai` `web-app`
+`generative-ai` `full-stack`
 
-Enter any topic and get a structured, AI-generated course in seconds.
+AI curriculum designer for universities: generates semester-wise curricula, unit-wise syllabi, Course Outcomes and CO-PO matrices from a degree, department and specialization.
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,vercel&theme=dark" height="30" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" height="30" />
 
 <a href="https://github.com/AdithyaKuncham/CourseCraft-AI"><img src="https://img.shields.io/badge/Code-0D1117?style=flat-square&logo=github&logoColor=white" /></a>
 <a href="https://coursecraft-ai-brown.vercel.app/"><img src="https://img.shields.io/badge/Live-58A6FF?style=flat-square&logo=vercel&logoColor=white" /></a>
@@ -85,7 +85,7 @@ Enter any topic and get a structured, AI-generated course in seconds.
 ### <img src="https://api.iconify.design/fluent-color/briefcase-48.svg" height="34" align="top" /> Placement Tracker
 `full-stack` `dashboard`
 
-Track placement drives, applications and progress in one dashboard.
+Personal job-application tracker with JWT login, full CRUD, status filters and a dashboard of interview, selection and rejection counts.
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" height="30" />
 
@@ -98,7 +98,7 @@ Track placement drives, applications and progress in one dashboard.
 ### <img src="https://api.iconify.design/fluent-color/heart-48.svg" height="34" align="top" /> Calories Burnt Prediction
 `machine-learning` `regression`
 
-Predicts calories burnt during exercise from workout and body data.
+Compares regression models (Linear, Decision Tree, KNN, Random Forest) for predicting calories burnt from exercise and body data; Random Forest scored best.
 
 <img src="https://skillicons.dev/icons?i=py,sklearn&theme=dark" height="30" />
 
